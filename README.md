@@ -3,6 +3,9 @@
 A lightweight, browser-based tracker for project support. It illustrates how a coordinator can maintain accurate task records, identify overdue and blocked work, and prepare a concise status update for a project manager.
 
 ## Try it
+
+**[Open the live interactive demo](https://michael-paris-bourseau.taupenectarine256.chatgpt.site/demos/project-coordination-toolkit/)** on Michael's professional portfolio. No sign-in or installation required.
+
 Open `index.html` in a browser. No installation, no external dependencies, and no login are required. The sample workspace is fictional. Select an as-of date, edit status, add a task, search or filter, and download the updated task records as JSON. Changes are kept in browser storage when available. Reset loads the original sample again.
 
 ## Workflow
